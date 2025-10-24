@@ -1,0 +1,60 @@
+const strings = {
+  application_title_1:'Integrated Public Grievance',
+  application_title_2:'Redressal System',
+  application_sub_title:'Government of Karnataka',
+
+  name:'Name',
+  department:'Department',
+  cancel:'Cancel',
+  mobile_number:'Mobile Number',
+  enter_mobile_number:'Enter Mobile Number',
+  something_went_wrong:'Something went wrong, please try again',
+  view:'View',
+  submit:'Submit',
+  comments:'Comments',
+  action:'Action',
+  close:'Close',
+  reasons:'Reasons',
+  select_reasons:'Select reason from the list',
+  address:'Address',
+
+  // login page
+  otp_did_not_match:'OTP did not match',
+  please_enter_otp:'Please Enter the OTP',
+  citizen_login : 'Citizen Login',
+  user_name : 'User Name',
+  password: 'Password',
+  enter_password:'Enter Password',
+  login:'Login',
+  are_you_sure_you_want_exit:"Are you sure you want exit?",
+  yes:'Yes',
+
+  send_OTP:'Send OTP',
+  enter_OTP:'Enter OTP',
+  resend_OTP:'Resend OTP',
+  verify:'Verify',
+  please_enter_mobile_number:'Please enter mobile number',
+  please_enter_valid_mobile_number:'Please enter valid mobile number',
+
+  //Grievance List
+  citizen_name:'Citizen Name',
+  grievance_description:'Grevience Description',
+  grievance_status_id:'Grievance Status ID',
+  grievance_list:'Grievance List',
+  grievance_id:'Grievance ID',
+  status_description:'Status Description',
+  created_date:'Created Date',
+  status_reason:'Status Reason',
+  resolution_expected_days:'Resolution expected in',
+  resolution_expected_date:'Resolution Expected Date',
+  closed_date:'Closed Date',
+
+  //dashboard
+  dashboard:'Dashboard',
+  category:'Category',
+  sub_category_1:'Sub Category 1',
+  sub_category_2:'Sub Category 2',
+  sub_category_3:'Sub Category 3',
+  sub_category_4:'Sub Category 4',
+}
+export default strings;
